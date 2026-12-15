@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">Pad app icon</title>
+  <rect width="1024" height="1024" fill="#000000"/>
+  <g transform="translate(304 162)">
+    <g transform="scale(6.135) translate(-173.5 -91.5)">
+      <path fill="#F1F1F1" d="M197.5 91.5 L241.3 144.5 L174 184.8 L173.5 120.5 C173.5 109 179.5 107.75 197.5 91.5 Z"/>
+      <path fill="#999999" d="M198.6 178.3 L197 205.6 L175.5 189.3 Z"/>
+    </g>
+  </g>
+</svg>
